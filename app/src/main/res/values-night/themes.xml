@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.PixelCrochet" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#211E1E</item>
+        <item name="android:navigationBarColor">#211E1E</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="colorAccent">@color/coral</item>
+    </style>
+</resources>

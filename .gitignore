@@ -1,0 +1,10 @@
+.gradle/
+local.properties
+**/build/
+*.apk
+*.keystore
+app/third_party/*.whl
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
