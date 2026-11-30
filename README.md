@@ -86,7 +86,8 @@ sh ./gradlew testDebugUnitTest
 Prueba funcional del algoritmo original y del adaptador Android en el equipo:
 
 ```bash
-python3 -m pip install numpy opencv-python-headless scipy scikit-learn
+python3 scripts/prepare_source.py
+python3 -m pip install numpy opencv-python-headless scipy scikit-learn joblib threadpoolctl
 python3 scripts/test_algorithms.py
 ```
 
@@ -100,7 +101,7 @@ python3 scripts/test_algorithms.py
 
 ## Algoritmo original
 
-`app/src/main/python/original_cell.py` conserva la celda principal del notebook entregado, sin reescribir sus operaciones científicas.
+`app/src/main/python/original_cell.py` conserva la celda principal del notebook entregado, sin reescribir sus operaciones científicas. Para preservar también los espacios y demás bytes invisibles durante la publicación, la primera compilación restaura este archivo desde los fragmentos verificables de `.import/`; `scripts/prepare_source.py` comprueba el paquete y la celda antes de escribirlo. Para consultarlo sin compilar, ejecuta `python3 scripts/prepare_source.py`.
 
 SHA-256:
 
